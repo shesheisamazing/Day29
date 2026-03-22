@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>JavaScript Callback function</h2>
+        <p>Do a calculation and then diplay the result.</p>
+        <p id="result"></p>
+        <script>
+            function myDisplayer(x){
+                document.getElementById("result").innerHTML=x
+            }
+            function myCalculator(num1,num2,myCallback){
+                let sum=num1+num2
+                myCallback(sum)
+            }
+            myCalculator(5,10,myDisplayer)
+        </script>
+    </body>
+</html>
